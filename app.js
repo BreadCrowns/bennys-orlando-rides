@@ -219,8 +219,11 @@ function getAllRides() {
   for (const park of PARKS_DATA) {
     for (const land of park.lands) {
       for (const ride of land.rides) {
+        const caNote = typeof CA_SHARED_RIDES !== "undefined" ? CA_SHARED_RIDES[ride.id] || null : null;
         list.push({
           ...ride,
+          flUnique: !caNote,
+          caNote,
           parkId: park.id,
           parkName: park.name,
           parkIcon: park.icon,
@@ -540,6 +543,7 @@ function renderExplorerRides(profile) {
         if (statusFilter === "unridden" && entry.ridden) return false;
         if (statusFilter === "nudge" && !pred.isBraveNudge) return false;
         if (statusFilter === "top-match" && (entry.ridden || pred.predictedFun < 4)) return false;
+        if (statusFilter === "fl-unique" && (typeof CA_SHARED_RIDES !== "undefined" && CA_SHARED_RIDES[ride.id])) return false;
 
         return true;
       });
@@ -607,6 +611,11 @@ function renderRideCard(ride, profile) {
             <span class="meta-pill">📏 ${ride.height}</span>
             <span class="meta-pill">⚡ Motion: ${ride.thrillBase}/5</span>
             <span class="meta-pill">👻 Spook: ${ride.scareBase}/5</span>
+            ${
+              typeof CA_SHARED_RIDES !== "undefined" && CA_SHARED_RIDES[ride.id]
+                ? `<span class="meta-pill ca-shared">🌉 ${CA_SHARED_RIDES[ride.id]}</span>`
+                : `<span class="meta-pill fl-unique">🌴 FL Unique</span>`
+            }
           </div>
         </div>
       </div>
@@ -839,11 +848,14 @@ function renderCheatSheet(profile) {
             : "—"
           : `<strong>${pred.predictedFun}/5</strong>`;
         const status = entry.ridden ? "✓ Ridden" : pred.badgeText;
+        const caNote = typeof CA_SHARED_RIDES !== "undefined" ? CA_SHARED_RIDES[ride.id] : null;
+        const uniqueCell = caNote ? `<span style="color:var(--text-muted);">${caNote}</span>` : `<strong style="color:#047857;">🌴 FL Unique</strong>`;
 
         rows.push(`
           <tr>
             <td><strong>${ride.name}</strong></td>
             <td>${land.name}</td>
+            <td>${uniqueCell}</td>
             <td>${ride.height}</td>
             <td>${funText}</td>
             <td>${thrillText}</td>
@@ -862,6 +874,7 @@ function renderCheatSheet(profile) {
             <tr>
               <th>Ride</th>
               <th>Land</th>
+              <th>🌴 FL Unique?</th>
               <th>Height</th>
               <th>🎉 Fun</th>
               <th>⚡ Thrill</th>

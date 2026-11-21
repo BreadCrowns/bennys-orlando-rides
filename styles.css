@@ -443,6 +443,18 @@ body {
   color: var(--text-muted);
 }
 
+.meta-pill.fl-unique {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+  color: #047857;
+}
+
+.meta-pill.ca-shared {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
 /* RIDDEN TOGGLE */
 .ridden-toggle {
   display: flex;

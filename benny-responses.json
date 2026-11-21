@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  1795209682776,
+    "updatedAt":  1795301475740,
     "rides":  {
                   "mk-wdw-railroad":  {
                                           "ridden":  true,
@@ -258,34 +258,34 @@
                                              "fun":  null,
                                              "thrillFeel":  null,
                                              "scareFeel":  null,
-                                             "gut":  "intense"
+                                             "gut":  "scary"
                                          },
                   "eu-mine-cart-madness":  {
-                                               "ridden":  false,
-                                               "fun":  null,
-                                               "thrillFeel":  null,
-                                               "scareFeel":  null,
+                                               "ridden":  true,
+                                               "fun":  4,
+                                               "thrillFeel":  4,
+                                               "scareFeel":  2,
                                                "gut":  "fun"
                                            },
                   "eu-mario-kart":  {
-                                        "ridden":  false,
-                                        "fun":  null,
-                                        "thrillFeel":  null,
-                                        "scareFeel":  null,
+                                        "ridden":  true,
+                                        "fun":  4,
+                                        "thrillFeel":  2,
+                                        "scareFeel":  2,
                                         "gut":  "fun"
                                     },
                   "eu-wing-gliders":  {
-                                          "ridden":  false,
-                                          "fun":  null,
-                                          "thrillFeel":  null,
-                                          "scareFeel":  null,
+                                          "ridden":  true,
+                                          "fun":  4,
+                                          "thrillFeel":  4,
+                                          "scareFeel":  2,
                                           "gut":  "fun"
                                       },
                   "eu-dragon-racer":  {
-                                          "ridden":  false,
-                                          "fun":  null,
-                                          "thrillFeel":  null,
-                                          "scareFeel":  null,
+                                          "ridden":  true,
+                                          "fun":  3,
+                                          "thrillFeel":  2,
+                                          "scareFeel":  1,
                                           "gut":  "fun"
                                       },
                   "eu-fyre-drill":  {
@@ -308,6 +308,139 @@
                                             "thrillFeel":  null,
                                             "scareFeel":  null,
                                             "gut":  "intense"
+                                        },
+                  "eu-yoshi":  {
+                                   "ridden":  true,
+                                   "fun":  1,
+                                   "thrillFeel":  1,
+                                   "scareFeel":  1,
+                                   "gut":  null
+                               },
+                  "ioa-velocicoaster":  {
+                                            "ridden":  false,
+                                            "fun":  null,
+                                            "thrillFeel":  null,
+                                            "scareFeel":  null,
+                                            "gut":  "intense"
+                                        },
+                  "ioa-hulk":  {
+                                   "ridden":  false,
+                                   "fun":  null,
+                                   "thrillFeel":  null,
+                                   "scareFeel":  null,
+                                   "gut":  "intense"
+                               },
+                  "ioa-spiderman":  {
+                                        "ridden":  false,
+                                        "fun":  null,
+                                        "thrillFeel":  null,
+                                        "scareFeel":  null,
+                                        "gut":  "scary"
+                                    },
+                  "ioa-dr-doom":  {
+                                      "ridden":  false,
+                                      "fun":  null,
+                                      "thrillFeel":  null,
+                                      "scareFeel":  null,
+                                      "gut":  "intense"
+                                  },
+                  "ioa-storm-force":  {
+                                          "ridden":  false,
+                                          "fun":  null,
+                                          "thrillFeel":  null,
+                                          "scareFeel":  null,
+                                          "gut":  "fun"
+                                      },
+                  "ioa-ripsaw-falls":  {
+                                           "ridden":  false,
+                                           "fun":  null,
+                                           "thrillFeel":  null,
+                                           "scareFeel":  null,
+                                           "gut":  "fun"
+                                       },
+                  "ioa-popeye":  {
+                                     "ridden":  false,
+                                     "fun":  null,
+                                     "thrillFeel":  null,
+                                     "scareFeel":  null,
+                                     "gut":  "fun"
+                                 },
+                  "ioa-kong":  {
+                                   "ridden":  false,
+                                   "fun":  null,
+                                   "thrillFeel":  null,
+                                   "scareFeel":  null,
+                                   "gut":  "scary"
+                               },
+                  "ioa-jp-river":  {
+                                       "ridden":  false,
+                                       "fun":  null,
+                                       "thrillFeel":  null,
+                                       "scareFeel":  null,
+                                       "gut":  "fun"
+                                   },
+                  "ioa-pteranodon":  {
+                                         "ridden":  false,
+                                         "fun":  null,
+                                         "thrillFeel":  null,
+                                         "scareFeel":  null,
+                                         "gut":  "fun"
+                                     },
+                  "ioa-hagrids":  {
+                                      "ridden":  false,
+                                      "fun":  null,
+                                      "thrillFeel":  null,
+                                      "scareFeel":  null,
+                                      "gut":  "fun"
+                                  },
+                  "ioa-forbidden-journey":  {
+                                                "ridden":  false,
+                                                "fun":  null,
+                                                "thrillFeel":  null,
+                                                "scareFeel":  null,
+                                                "gut":  "scary"
+                                            },
+                  "ioa-hippogriff":  {
+                                         "ridden":  false,
+                                         "fun":  null,
+                                         "thrillFeel":  null,
+                                         "scareFeel":  null,
+                                         "gut":  "fun"
+                                     },
+                  "ioa-hogwarts-express":  {
+                                               "ridden":  false,
+                                               "fun":  null,
+                                               "thrillFeel":  null,
+                                               "scareFeel":  null,
+                                               "gut":  "fun"
+                                           },
+                  "ioa-cat-in-hat":  {
+                                         "ridden":  false,
+                                         "fun":  null,
+                                         "thrillFeel":  null,
+                                         "scareFeel":  null,
+                                         "gut":  "fun"
+                                     },
+                  "ioa-seuss-trolley":  {
+                                            "ridden":  false,
+                                            "fun":  null,
+                                            "thrillFeel":  null,
+                                            "scareFeel":  null,
+                                            "gut":  "boring"
+                                        },
+                  "ioa-one-fish":  {
+                                       "ridden":  false,
+                                       "fun":  null,
+                                       "thrillFeel":  null,
+                                       "scareFeel":  null,
+                                       "gut":  "fun"
+                                   },
+                  "ioa-caro-seuss-el":  {
+                                            "ridden":  false,
+                                            "fun":  null,
+                                            "thrillFeel":  null,
+                                            "scareFeel":  null,
+                                            "gut":  "fun"
                                         }
               }
 }

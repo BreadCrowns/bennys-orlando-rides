@@ -1256,3 +1256,40 @@ const PARKS_DATA = [
     ]
   }
 ];
+
+// Rides that also have a counterpart at Disneyland Resort (DLR) or Universal Studios Hollywood (USH)
+const CA_SHARED_RIDES = {
+  "mk-wdw-railroad": "Also in CA (Disneyland)",
+  "mk-main-street-vehicles": "Also in CA (Disneyland)",
+  "mk-jungle-cruise": "Also in CA (Disneyland)",
+  "mk-pirates": "Also in CA (Disneyland)",
+  "mk-big-thunder": "Also in CA (Disneyland)",
+  "mk-tianas-bayou": "Also in CA (Disneyland)",
+  "mk-haunted-mansion": "Also in CA (Disneyland)",
+  "mk-peter-pan": "Also in CA (Disneyland)",
+  "mk-small-world": "Also in CA (Disneyland)",
+  "mk-winnie-the-pooh": "Also in CA (Disneyland)",
+  "mk-little-mermaid": "Also in CA (DCA)",
+  "mk-mad-tea-party": "Also in CA (Disneyland)",
+  "mk-dumbo": "Also in CA (Disneyland)",
+  "mk-carousel": "Also in CA (Disneyland)",
+  "mk-space-mountain": "Also in CA (Disneyland)",
+  "mk-buzz-lightyear": "Also in CA (Disneyland)",
+  "mk-astro-orbiter": "Also in CA (Disneyland)",
+  "mk-speedway": "Also in CA (Disneyland)",
+  "ep-soarin": "Also in CA (DCA)",
+  "hs-runaway-railway": "Also in CA (Disneyland)",
+  "hs-star-tours": "Also in CA (Disneyland)",
+  "hs-toy-story-mania": "Also in CA (DCA)",
+  "hs-rise-of-resistance": "Also in CA (Disneyland)",
+  "hs-smugglers-run": "Also in CA (Disneyland)",
+  "usf-minion-mayhem": "Also in CA (USH)",
+  "usf-mummy": "Similar in CA (USH)",
+  "usf-transformers": "Also in CA (USH)",
+  "usf-simpsons": "Also in CA (USH)",
+  "ioa-jp-river": "Similar in CA (USH)",
+  "ioa-forbidden-journey": "Also in CA (USH)",
+  "ioa-hippogriff": "Also in CA (USH)",
+  "eu-mario-kart": "Also in CA (USH)"
+};
+
