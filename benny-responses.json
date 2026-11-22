@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  1795301475740,
+    "updatedAt":  1795317964481,
     "rides":  {
                   "mk-wdw-railroad":  {
                                           "ridden":  true,
@@ -441,6 +441,90 @@
                                             "thrillFeel":  null,
                                             "scareFeel":  null,
                                             "gut":  "fun"
-                                        }
+                                        },
+                  "usf-hogwarts-express":  {
+                                               "ridden":  false,
+                                               "fun":  null,
+                                               "thrillFeel":  null,
+                                               "scareFeel":  null,
+                                               "gut":  "fun"
+                                           },
+                  "usf-minion-blast":  {
+                                           "ridden":  false,
+                                           "fun":  null,
+                                           "thrillFeel":  null,
+                                           "scareFeel":  null,
+                                           "gut":  "fun"
+                                       },
+                  "usf-et-adventure":  {
+                                           "ridden":  false,
+                                           "fun":  null,
+                                           "thrillFeel":  null,
+                                           "scareFeel":  null,
+                                           "gut":  "boring"
+                                       },
+                  "usf-trolls":  {
+                                     "ridden":  false,
+                                     "fun":  null,
+                                     "thrillFeel":  null,
+                                     "scareFeel":  null,
+                                     "gut":  "fun"
+                                 },
+                  "usf-mummy":  {
+                                    "ridden":  false,
+                                    "fun":  null,
+                                    "thrillFeel":  null,
+                                    "scareFeel":  null,
+                                    "gut":  "scary"
+                                },
+                  "usf-gringotts":  {
+                                        "ridden":  false,
+                                        "fun":  null,
+                                        "thrillFeel":  null,
+                                        "scareFeel":  null,
+                                        "gut":  "intense"
+                                    },
+                  "usf-minion-mayhem":  {
+                                            "ridden":  false,
+                                            "fun":  null,
+                                            "thrillFeel":  null,
+                                            "scareFeel":  null,
+                                            "gut":  "fun"
+                                        },
+                  "usf-jimmy-fallon":  {
+                                           "ridden":  false,
+                                           "fun":  null,
+                                           "thrillFeel":  null,
+                                           "scareFeel":  null,
+                                           "gut":  "fun"
+                                       },
+                  "usf-transformers":  {
+                                           "ridden":  false,
+                                           "fun":  null,
+                                           "thrillFeel":  null,
+                                           "scareFeel":  null,
+                                           "gut":  "fun"
+                                       },
+                  "usf-simpsons":  {
+                                       "ridden":  false,
+                                       "fun":  null,
+                                       "thrillFeel":  null,
+                                       "scareFeel":  null,
+                                       "gut":  "fun"
+                                   },
+                  "usf-kang-kodos":  {
+                                         "ridden":  false,
+                                         "fun":  null,
+                                         "thrillFeel":  null,
+                                         "scareFeel":  null,
+                                         "gut":  "fun"
+                                     },
+                  "usf-mib":  {
+                                  "ridden":  false,
+                                  "fun":  null,
+                                  "thrillFeel":  null,
+                                  "scareFeel":  null,
+                                  "gut":  "fun"
+                              }
               }
 }
