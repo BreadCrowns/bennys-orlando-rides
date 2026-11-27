@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  1795317964481,
+    "updatedAt":  1795795948419,
     "rides":  {
                   "mk-wdw-railroad":  {
                                           "ridden":  true,
@@ -23,10 +23,10 @@
                                            "gut":  null
                                        },
                   "mk-pirates":  {
-                                     "ridden":  false,
-                                     "fun":  null,
-                                     "thrillFeel":  null,
-                                     "scareFeel":  null,
+                                     "ridden":  true,
+                                     "fun":  3,
+                                     "thrillFeel":  2,
+                                     "scareFeel":  2,
                                      "gut":  "fun"
                                  },
                   "mk-magic-carpets":  {
@@ -51,16 +51,16 @@
                                           "gut":  null
                                       },
                   "mk-haunted-mansion":  {
-                                             "ridden":  false,
-                                             "fun":  null,
-                                             "thrillFeel":  null,
-                                             "scareFeel":  null,
+                                             "ridden":  true,
+                                             "fun":  1,
+                                             "thrillFeel":  2,
+                                             "scareFeel":  5,
                                              "gut":  "scary"
                                          },
                   "mk-seven-dwarfs":  {
                                           "ridden":  true,
-                                          "fun":  2,
-                                          "thrillFeel":  1,
+                                          "fun":  3,
+                                          "thrillFeel":  3,
                                           "scareFeel":  1,
                                           "gut":  null
                                       },
@@ -121,17 +121,17 @@
                                          "gut":  "fun"
                                      },
                   "mk-tron":  {
-                                  "ridden":  false,
-                                  "fun":  null,
-                                  "thrillFeel":  null,
-                                  "scareFeel":  null,
+                                  "ridden":  true,
+                                  "fun":  4,
+                                  "thrillFeel":  4,
+                                  "scareFeel":  1,
                                   "gut":  "fun"
                               },
                   "mk-space-mountain":  {
-                                            "ridden":  false,
-                                            "fun":  null,
-                                            "thrillFeel":  null,
-                                            "scareFeel":  null,
+                                            "ridden":  true,
+                                            "fun":  4,
+                                            "thrillFeel":  3,
+                                            "scareFeel":  1,
                                             "gut":  "fun"
                                         },
                   "mk-buzz-lightyear":  {
@@ -157,30 +157,30 @@
                                        },
                   "mk-speedway":  {
                                       "ridden":  true,
-                                      "fun":  3,
-                                      "thrillFeel":  3,
-                                      "scareFeel":  2,
+                                      "fun":  2,
+                                      "thrillFeel":  2,
+                                      "scareFeel":  1,
                                       "gut":  null
                                   },
                   "ep-spaceship-earth":  {
-                                             "ridden":  false,
-                                             "fun":  null,
-                                             "thrillFeel":  null,
-                                             "scareFeel":  null,
+                                             "ridden":  true,
+                                             "fun":  2,
+                                             "thrillFeel":  1,
+                                             "scareFeel":  1,
                                              "gut":  null
                                          },
                   "ep-cosmic-rewind":  {
-                                           "ridden":  false,
-                                           "fun":  null,
-                                           "thrillFeel":  null,
-                                           "scareFeel":  null,
+                                           "ridden":  true,
+                                           "fun":  5,
+                                           "thrillFeel":  4,
+                                           "scareFeel":  1,
                                            "gut":  "fun"
                                        },
                   "ep-test-track":  {
-                                        "ridden":  false,
-                                        "fun":  null,
-                                        "thrillFeel":  null,
-                                        "scareFeel":  null,
+                                        "ridden":  true,
+                                        "fun":  3,
+                                        "thrillFeel":  3,
+                                        "scareFeel":  1,
                                         "gut":  "fun"
                                     },
                   "ep-mission-space-green":  {
@@ -331,10 +331,10 @@
                                    "gut":  "intense"
                                },
                   "ioa-spiderman":  {
-                                        "ridden":  false,
-                                        "fun":  null,
-                                        "thrillFeel":  null,
-                                        "scareFeel":  null,
+                                        "ridden":  true,
+                                        "fun":  3,
+                                        "thrillFeel":  3,
+                                        "scareFeel":  4,
                                         "gut":  "scary"
                                     },
                   "ioa-dr-doom":  {
@@ -380,17 +380,17 @@
                                        "gut":  "fun"
                                    },
                   "ioa-pteranodon":  {
-                                         "ridden":  false,
-                                         "fun":  null,
-                                         "thrillFeel":  null,
-                                         "scareFeel":  null,
+                                         "ridden":  true,
+                                         "fun":  3,
+                                         "thrillFeel":  2,
+                                         "scareFeel":  1,
                                          "gut":  "fun"
                                      },
                   "ioa-hagrids":  {
-                                      "ridden":  false,
-                                      "fun":  null,
-                                      "thrillFeel":  null,
-                                      "scareFeel":  null,
+                                      "ridden":  true,
+                                      "fun":  5,
+                                      "thrillFeel":  4,
+                                      "scareFeel":  3,
                                       "gut":  "fun"
                                   },
                   "ioa-forbidden-journey":  {
@@ -450,24 +450,24 @@
                                                "gut":  "fun"
                                            },
                   "usf-minion-blast":  {
-                                           "ridden":  false,
-                                           "fun":  null,
-                                           "thrillFeel":  null,
-                                           "scareFeel":  null,
+                                           "ridden":  true,
+                                           "fun":  3,
+                                           "thrillFeel":  2,
+                                           "scareFeel":  1,
                                            "gut":  "fun"
                                        },
                   "usf-et-adventure":  {
-                                           "ridden":  false,
-                                           "fun":  null,
-                                           "thrillFeel":  null,
-                                           "scareFeel":  null,
+                                           "ridden":  true,
+                                           "fun":  3,
+                                           "thrillFeel":  2,
+                                           "scareFeel":  2,
                                            "gut":  "boring"
                                        },
                   "usf-trolls":  {
-                                     "ridden":  false,
-                                     "fun":  null,
-                                     "thrillFeel":  null,
-                                     "scareFeel":  null,
+                                     "ridden":  true,
+                                     "fun":  3,
+                                     "thrillFeel":  2,
+                                     "scareFeel":  1,
                                      "gut":  "fun"
                                  },
                   "usf-mummy":  {
@@ -520,11 +520,39 @@
                                          "gut":  "fun"
                                      },
                   "usf-mib":  {
-                                  "ridden":  false,
-                                  "fun":  null,
-                                  "thrillFeel":  null,
-                                  "scareFeel":  null,
+                                  "ridden":  true,
+                                  "fun":  3,
+                                  "thrillFeel":  2,
+                                  "scareFeel":  2,
                                   "gut":  "fun"
-                              }
+                              },
+                  "ep-figment":  {
+                                     "ridden":  true,
+                                     "fun":  3,
+                                     "thrillFeel":  2,
+                                     "scareFeel":  1,
+                                     "gut":  null
+                                 },
+                  "hs-star-tours":  {
+                                        "ridden":  true,
+                                        "fun":  2,
+                                        "thrillFeel":  2,
+                                        "scareFeel":  1,
+                                        "gut":  null
+                                    },
+                  "hs-slinky-dog":  {
+                                        "ridden":  true,
+                                        "fun":  4,
+                                        "thrillFeel":  3,
+                                        "scareFeel":  1,
+                                        "gut":  null
+                                    },
+                  "ak-kilimanjaro":  {
+                                         "ridden":  true,
+                                         "fun":  3,
+                                         "thrillFeel":  1,
+                                         "scareFeel":  1,
+                                         "gut":  null
+                                     }
               }
 }
